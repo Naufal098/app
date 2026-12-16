@@ -1,0 +1,5 @@
+LiveChat HI OPANG - versi Rust native v12
+
+Extract All, lalu klik dua kali LiveChat.exe.
+Overlay OBS: gear > OVERLAY OBS > Salin, lalu di OBS: Sources + > Browser > tempel link.
+Kalau ada yang tidak muncul: kirim livechat-log.txt dan screenshot.
